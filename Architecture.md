@@ -4,4 +4,4 @@
 
 ## Architecture actuelle 
 
-![](https://github.com/ClubCedille/cynergie-modbus-adapter/doc/cynergie-current.png)
+![](https://github.com/ClubCedille/cynergie-modbus-adapter/tree/master/doc/cynergie-current.png)
